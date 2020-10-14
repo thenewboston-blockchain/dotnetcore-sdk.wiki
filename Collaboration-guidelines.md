@@ -8,9 +8,9 @@ If you want to work on something that is not already listed as an issue, create 
 
 If you've created your own issue, wait for it to get approved. If you want to work on an existing issue, comment on it that you are interested in working on it. Wait for the issue to get assigned to you, and only then start working.
 
-### 3. Pull the latest version of `main` and make your branch
+### 3. Fork the repository 
 
-Always make sure to work on the latest version of the `main` branch. From there, create your own branch and put all your work there.
+Follow [this guide on how to fork a repository and make a pull request](https://jarv.is/notes/how-to-pull-request-fork-github/). Refer back to it whenever necessary :) 
 
 ### 4. Create a pull request 
 
